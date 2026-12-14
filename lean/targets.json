@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "d6d3a9b9765b4338ada6bdabd03936c8cc040f4dcabb606c58ba830a67db4e47",
-      "source": {
-        "revision": "49c916950a451e172e96dec9c81fc17c2d9662ae",
-        "path": "README.md",
-        "sha256": "6aeccfb1b0889b87b0c099d1b7f3bcc1c2e6e62214690291abde12487e4af751",
-        "authors": [
-          "Ron Graham"
-        ],
-        "locator": "Problem 58, Statement and Status/Conjectures",
-        "prior_credit": "Ron Graham posed the question at MSRI in August 2003. Joseph O'Rourke recorded it as Problem 58 of The Open Problems Project in August 2004."
-      },
       "reading": {
         "en": {
           "statement": "For every noncollinear triple of points in the Euclidean plane, is there a coloring of the entire plane with three colors such that no congruent copy of the triple has all three vertices of the same color?",
@@ -35,7 +23,43 @@
           "title": "平面三染色能否避开指定的单色三角形",
           "value": "命题区分了事先指定的三角形和它在平面上的摆放。每个三角形都可单独选择染色，但该染色必须同时避开它的所有单色全等副本。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Zero area is excluded. All orientations, reflected copies, isosceles and equilateral triangles are included. Any unused color could be introduced by splitting a color class without creating a monochromatic triangle.",
+        "correspondence": {
+          "conclusion": "The three colors on each candidate copy cannot all agree.",
+          "correspondence": "Every rigid placement gives the three equalities. Conversely the side-side-side criterion extends each length-preserving match of vertices to a plane isometry, possibly reversing orientation. Quantifying over ordered copies covers all vertex matchings.",
+          "definitions": "toppSqDist is squared Euclidean distance. The determinant tests noncollinearity. Equality of the three squared lengths gives equality of their nonnegative lengths.",
+          "hypotheses": "Only the original vertices are required to be noncollinear. The three equalities force each tested copy to be nondegenerate as well.",
+          "reviewer": "site-review-C_SBbGY8hAilII1iDbOa07zvf9XvWreGqDhIjL486xs",
+          "scope": "The one main question and Graham's affirmative conjecture concern the same assertion. The motivation points to a separate catalogue entry on unit distances, and the reward and historical notes add no independent result about these triangles.",
+          "source_statement": "The statement asks whether each triangle admits its own three-coloring avoiding every monochromatic congruent copy."
+        },
+        "dependencies": "Real arithmetic, the planar determinant criterion for collinearity and side-side-side congruence. No earlier inventory point is assumed.",
+        "domains": "All ordered triples of points of the real coordinate plane and all maps of that plane to a palette of three colors.",
+        "evidence": {
+          "audit_sha256": "effce2f85737d19e3633eeff489bed8fec823c452e169554fa16aa0884ed3c6f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d1da7197bb390be163dbe81df77a37fdac6cb32115b93ce9f782287f802e2082"
+        },
+        "nonvacuity": "The coordinate origin and two unit coordinate vectors give a triangle. Every triple is congruent to itself, so a constant coloring fails.",
+        "preparer": "site-publication-49c916950a451e172e96dec9c81fc17c2d9662ae",
+        "reviewer": "site-review-C_SBbGY8hAilII1iDbOa07zvf9XvWreGqDhIjL486xs",
+        "source_sha256": "6aeccfb1b0889b87b0c099d1b7f3bcc1c2e6e62214690291abde12487e4af751",
+        "target_digest": "d6d3a9b9765b4338ada6bdabd03936c8cc040f4dcabb606c58ba830a67db4e47"
+      },
+      "source": {
+        "authors": [
+          "Ron Graham"
+        ],
+        "locator": "Problem 58, Statement and Status/Conjectures",
+        "path": "README.md",
+        "prior_credit": "Ron Graham posed the question at MSRI in August 2003. Joseph O'Rourke recorded it as Problem 58 of The Open Problems Project in August 2004.",
+        "revision": "49c916950a451e172e96dec9c81fc17c2d9662ae",
+        "sha256": "6aeccfb1b0889b87b0c099d1b7f3bcc1c2e6e62214690291abde12487e4af751"
+      },
+      "state": "ready",
+      "target_digest": "d6d3a9b9765b4338ada6bdabd03936c8cc040f4dcabb606c58ba830a67db4e47"
     }
   }
 }
