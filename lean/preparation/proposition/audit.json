@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Coincident vertices have determinant zero. Collinear triples also have zero determinant and lie outside the question.",
+      "clause": "triangle",
+      "conclusion": "Every nondegenerate planar triangle activates the remainder of the statement about its colorings.",
+      "definitions": "The determinant of the two difference vectors is the planar signed area test for noncollinearity.",
+      "dependencies": "The local statement elaborates with Mathlib.Basic.Real.Basic, real arithmetic, products, and the finite three-element color type.",
+      "hypotheses": "The initial determinant must be nonzero, which implies distinct vertices and a genuine triangle.",
+      "nonvacuity": "The origin together with the two coordinate unit vectors has determinant one and activates the implication.",
+      "quantifiers": "Every ordered triple of coordinate pairs is quantified before any coloring is chosen.",
+      "scope_and_credit": "Ron Graham posed the question at MSRI in August 2003. Joseph O’Rourke recorded it in Problem 58 in August 2004.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The map may use fewer than three colors. The finite palette does not assert surjectivity onto all colors.",
+      "clause": "coloring",
+      "conclusion": "For each input triangle, the proposition asks for a coloring of the entire real plane using this palette.",
+      "definitions": "A coloring is any function from a pair of real coordinates to the three-element type Fin three.",
+      "dependencies": "The local statement elaborates with Mathlib.Basic.Real.Basic, real arithmetic, products, and the finite three-element color type.",
+      "hypotheses": "There is no measurability or periodicity assumption. A different coloring may be chosen for each input triangle.",
+      "nonvacuity": "The origin belongs to the domain and the finite palette has three inhabitants. The placement restriction still determines which colorings can work.",
+      "quantifiers": "The single coloring is existential after the universal input triple and before all placements are quantified.",
+      "scope_and_credit": "Ron Graham posed the question at MSRI in August 2003. Joseph O’Rourke recorded it in Problem 58 in August 2004.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The identity placement is included, and reflected placements are included because the tests use distances alone.",
+      "clause": "avoidance",
+      "conclusion": "The consequent negates simultaneous equality of the first color with the second and the second with the third.",
+      "definitions": "The function adds squares of the coordinate differences. The three equalities fix each corresponding side length.",
+      "dependencies": "The local statement elaborates with Mathlib.Basic.Real.Basic, real arithmetic, products, and the finite three-element color type.",
+      "hypotheses": "All three matching distance equalities are required. Reflections and orientation-preserving rigid motions both preserve them.",
+      "nonvacuity": "Choosing the output points identical to the three input points satisfies all three distance tests by reflexivity.",
+      "quantifiers": "Every triple of output points is tested under the one coloring already selected for the initial triangle.",
+      "scope_and_credit": "Ron Graham posed the question at MSRI in August 2003. Joseph O’Rourke recorded it in Problem 58 in August 2004.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d1da7197bb390be163dbe81df77a37fdac6cb32115b93ce9f782287f802e2082",
+  "repository": "lean4human/L4H-20261214-113243-F4F1-ThreeColorsAvoidEveryCopyOfAPrescribedTriangle",
+  "reviewer_operation": "site-review-C_SBbGY8hAilII1iDbOa07zvf9XvWreGqDhIjL486xs",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The entry asks a single yes-or-no question for every prescribed planar triangle. The subsequent sentences define a copy by a rigid motion and let the coloring depend on the original triangle. The conjecture repeats the positive direction of the same claim, and the related problem is listed separately. All of these scope constraints are accounted for.",
+  "source_digest": "6aeccfb1b0889b87b0c099d1b7f3bcc1c2e6e62214690291abde12487e4af751",
+  "target_id": "proposition"
+}
