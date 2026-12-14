@@ -1,0 +1,87 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For any (planar) triangle $T$",
+      "id": "triangle",
+      "lean_fragment": "∀ a b c : ℝ × ℝ,\n    (b.1 - a.1) * (c.2 - a.2) ≠ (b.2 - a.2) * (c.1 - a.1) →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "is there is a $3$-coloring of the (infinite)\nplane",
+      "id": "coloring",
+      "lean_fragment": "∃ color : ℝ × ℝ → Fin 3,",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "with no monochromatic copy of $T$?",
+      "id": "avoidance",
+      "lean_fragment": "∀ x y z : ℝ × ℝ,\n        toppSqDist x y = toppSqDist a b →\n        toppSqDist y z = toppSqDist b c →\n        toppSqDist z x = toppSqDist c a →\n        ¬ (color x = color y ∧ color y = color z)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-49c916950a451e172e96dec9c81fc17c2d9662ae",
+  "reading": {
+    "en": {
+      "contribution": "The target separates a fixed triangle from its placements. It permits a different coloring for each triangle and tests all congruent copies under that coloring.",
+      "credit": "Ron Graham posed the question at MSRI in August 2003. Joseph O'Rourke recorded it as Problem 58 of The Open Problems Project in August 2004.",
+      "motivation": "A coloring that avoids one prescribed triangle may allow others. How far can this dependence on the shape and size of the triangle reduce the number of colors needed?",
+      "statement": "For every noncollinear triple of points in the Euclidean plane, is there a coloring of the entire plane with three colors such that no congruent copy of the triple has all three vertices of the same color?",
+      "title": "Avoiding a prescribed monochromatic triangle with three colors"
+    },
+    "zh": {
+      "contribution": "命题区分了事先指定的三角形和它在平面上的摆放。每个三角形都可单独选择染色，但该染色必须同时避开它的所有单色全等副本。",
+      "credit": "Ron Graham 于 2003 年 8 月在 MSRI 提出此问。Joseph O’Rourke 于 2004 年 8 月将它收录为 The Open Problems Project 第 58 题。",
+      "motivation": "只要求避开一种指定形状和尺寸的单色三角形，仍允许出现其他单色三角形。这种自由能否把所需色数降到三种？",
+      "statement": "对欧氏平面中任意三个不共线的点，能否把整个平面染成三色，使与这三个点组成的三角形全等的每个三角形都没有三个同色顶点？",
+      "title": "平面三染色能否避开指定的单色三角形"
+    }
+  },
+  "repository": "lean4human/L4H-20261214-113243-F4F1-ThreeColorsAvoidEveryCopyOfAPrescribedTriangle",
+  "review_scope": {
+    "boundary_cases": "Zero area is excluded. All orientations, reflected copies, isosceles and equilateral triangles are included. Any unused color could be introduced by splitting a color class without creating a monochromatic triangle.",
+    "correspondence": {
+      "conclusion": "The three colors on each candidate copy cannot all agree.",
+      "correspondence": "Every rigid placement gives the three equalities. Conversely the side-side-side criterion extends each length-preserving match of vertices to a plane isometry, possibly reversing orientation. Quantifying over ordered copies covers all vertex matchings.",
+      "definitions": "toppSqDist is squared Euclidean distance. The determinant tests noncollinearity. Equality of the three squared lengths gives equality of their nonnegative lengths.",
+      "hypotheses": "Only the original vertices are required to be noncollinear. The three equalities force each tested copy to be nondegenerate as well.",
+      "reviewer": "site-review-C_SBbGY8hAilII1iDbOa07zvf9XvWreGqDhIjL486xs",
+      "scope": "The one main question and Graham's affirmative conjecture concern the same assertion. The motivation points to a separate catalogue entry on unit distances, and the reward and historical notes add no independent result about these triangles.",
+      "source_statement": "The statement asks whether each triangle admits its own three-coloring avoiding every monochromatic congruent copy."
+    },
+    "dependencies": "Real arithmetic, the planar determinant criterion for collinearity and side-side-side congruence. No earlier inventory point is assumed.",
+    "domains": "All ordered triples of points of the real coordinate plane and all maps of that plane to a palette of three colors.",
+    "nonvacuity": "The coordinate origin and two unit coordinate vectors give a triangle. Every triple is congruent to itself, so a constant coloring fails.",
+    "preparer": "site-publication-49c916950a451e172e96dec9c81fc17c2d9662ae",
+    "reviewer": "site-review-C_SBbGY8hAilII1iDbOa07zvf9XvWreGqDhIjL486xs",
+    "source_sha256": "6aeccfb1b0889b87b0c099d1b7f3bcc1c2e6e62214690291abde12487e4af751",
+    "target_digest": "d6d3a9b9765b4338ada6bdabd03936c8cc040f4dcabb606c58ba830a67db4e47"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Ron Graham"
+    ],
+    "locator": "Problem 58, Statement and Status/Conjectures",
+    "path": "README.md",
+    "prior_credit": "Ron Graham posed the question at MSRI in August 2003. Joseph O'Rourke recorded it as Problem 58 of The Open Problems Project in August 2004.",
+    "revision": "49c916950a451e172e96dec9c81fc17c2d9662ae",
+    "sha256": "6aeccfb1b0889b87b0c099d1b7f3bcc1c2e6e62214690291abde12487e4af751"
+  },
+  "source_digest": "6aeccfb1b0889b87b0c099d1b7f3bcc1c2e6e62214690291abde12487e4af751",
+  "sources": {
+    "README.md": {
+      "sha256": "6aeccfb1b0889b87b0c099d1b7f3bcc1c2e6e62214690291abde12487e4af751"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Basic.Real.Basic\n\ndef toppSqDist (u v : ℝ × ℝ) : ℝ :=\n  (u.1 - v.1)^2 + (u.2 - v.2)^2\n\ndef wishpool_target_prop : Prop :=\n  ∀ a b c : ℝ × ℝ,\n    (b.1 - a.1) * (c.2 - a.2) ≠ (b.2 - a.2) * (c.1 - a.1) →\n    ∃ color : ℝ × ℝ → Fin 3,\n      ∀ x y z : ℝ × ℝ,\n        toppSqDist x y = toppSqDist a b →\n        toppSqDist y z = toppSqDist b c →\n        toppSqDist z x = toppSqDist c a →\n        ¬ (color x = color y ∧ color y = color z)\n",
+    "state": "preparing",
+    "target_digest": "d6d3a9b9765b4338ada6bdabd03936c8cc040f4dcabb606c58ba830a67db4e47"
+  },
+  "target_id": "proposition"
+}
