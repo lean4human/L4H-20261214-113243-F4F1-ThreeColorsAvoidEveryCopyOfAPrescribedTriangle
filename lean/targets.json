@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-113243-F4F1-ThreeColorsAvoidEveryCopyOfAPrescribedTriangle",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d6d3a9b9765b4338ada6bdabd03936c8cc040f4dcabb606c58ba830a67db4e47",
+      "source": {
+        "revision": "49c916950a451e172e96dec9c81fc17c2d9662ae",
+        "path": "README.md",
+        "sha256": "6aeccfb1b0889b87b0c099d1b7f3bcc1c2e6e62214690291abde12487e4af751",
+        "authors": [
+          "Ron Graham"
+        ],
+        "locator": "Problem 58, Statement and Status/Conjectures",
+        "prior_credit": "Ron Graham posed the question at MSRI in August 2003. Joseph O'Rourke recorded it as Problem 58 of The Open Problems Project in August 2004."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every noncollinear triple of points in the Euclidean plane, is there a coloring of the entire plane with three colors such that no congruent copy of the triple has all three vertices of the same color?",
+          "title": "Avoiding a prescribed monochromatic triangle with three colors",
+          "value": "The target separates a fixed triangle from its placements. It permits a different coloring for each triangle and tests all congruent copies under that coloring."
+        },
+        "zh": {
+          "statement": "对欧氏平面中任意三个不共线的点，能否把整个平面染成三色，使与这三个点组成的三角形全等的每个三角形都没有三个同色顶点？",
+          "title": "平面三染色能否避开指定的单色三角形",
+          "value": "命题区分了事先指定的三角形和它在平面上的摆放。每个三角形都可单独选择染色，但该染色必须同时避开它的所有单色全等副本。"
+        }
+      }
+    }
+  }
 }
